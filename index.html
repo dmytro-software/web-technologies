@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="container">
+
+    <section class="left-column">
+
+        <div class="add-panel">
+
+            <label for="product-input" class="visually-hidden">Назва товару</label>
+
+            <input id="product-input" type="text" placeholder="Назва товару">
+
+            <button class="add-btn" data-tooltip="Додати товар" aria-label="Додати товар">Додати</button>
+        </div>
+
+        <div class="product">
+
+            <span class="product-name">Banana</span>
+
+            <div class="counter">
+
+                <button class="minus" data-tooltip="Зменшити" aria-label="Зменшити"> - </button>
+
+                <span class="amount">4</span>
+
+                <button class="plus" data-tooltip="Збільшити" aria-label="Збільшити"> + </button>
+
+            </div>
+
+            <button class="delete-btn" data-tooltip="Видалити" aria-label="Видалити"> × </button>
+
+        </div>
+
+    </section>
+
+    <aside class="right-column">
+
+        <div class="box">
+            <h2>Залишилось</h2>
+
+            <span class="product-item">Banana 
+                <span class="badge-number">4</span>
+            </span>
+        </div>
+
+        <div class="box">
+            <h2>Куплено</h2>
+        </div>
+
+    </aside>
+
+</main>
+
+<div class="badge">
+
+    <div class="badge-front">BuyList</div>
+    <div class="badge-back">Поплавський Дмитро</div>
+</div>
+</body>
+</html>
